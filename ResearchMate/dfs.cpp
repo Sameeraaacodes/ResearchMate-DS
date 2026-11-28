@@ -11,29 +11,25 @@ void DFS::resetVisited() {
         visited[i] = false;
 }
 
-void DFS::search(int adj[5][5], int node) {
+void DFS::search(int adj[5][5], string names[5], int node) {
     visited[node] = true;
-    cout << node << " ";
+    cout << "  - " << names[node] << endl;
 
-    // explore every unvisited neighbor of the current node
     for (int i = 0; i < 5; i++) {
         if (adj[node][i] == 1 && visited[i] == false) {
-            search(adj, i);
+            search(adj, names, i);
         }
     }
 }
 
-void DFS::searchAll(int adj[5][5]) {
+void DFS::searchAll(int adj[5][5], string names[5]) {
     resetVisited();
 
-    cout << "DFS Research Paper Exploration: ";
+    cout << "DFS Research Paper Exploration:\n";
 
-    // start DFS from every unvisited vertex (handles disconnected graphs)
     for (int i = 0; i < 5; i++) {
         if (visited[i] == false) {
-            search(adj, i);
+            search(adj, names, i);
         }
     }
-
-    cout << endl;
 }

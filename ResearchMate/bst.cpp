@@ -201,3 +201,6 @@ void BST::displayMax() {
         cout << "Largest Paper ID: " << p->id << " - " << p->title << endl;
     }
 }
+bool BST::contains(int id) {
+    return searchNode(root, id) != NULL;
+}

@@ -39,6 +39,7 @@ public:
     void deletePaper(int id);
     void displayInorder();
     void displayPreorder();
+    bool contains(int id);
     void displayPostorder();
     void displayMin();
     void displayMax();

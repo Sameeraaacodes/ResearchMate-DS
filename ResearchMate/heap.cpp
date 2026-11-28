@@ -47,7 +47,7 @@ void Heap::heapifyDown(int index) {
     }
 }
 
-void Heap::insert(int paperScore, string paperTitle) {
+void Heap::insert(int paperScore, string paperTitle, bool show) {
     if (size == 10) {
         cout << "Heap is full!" << endl;
         return;
@@ -59,7 +59,8 @@ void Heap::insert(int paperScore, string paperTitle) {
     heapifyUp(size);
     size++;
 
-    cout << "Paper inserted successfully." << endl;
+    if (show)
+        cout << "Paper inserted successfully." << endl;
 }
 
 void Heap::displayTopPaper() {
@@ -110,4 +111,21 @@ int Heap::getSize() {
 
 bool Heap::isEmpty() {
     return size == 0;
+}
+
+void Heap::displayRanked() {
+    Heap copy = *this;      // work on a copy so this heap is untouched
+    int rank = 1;
+
+    while (copy.size > 0) {
+        cout << rank++ << ". " << copy.title[0]
+            << " (Score: " << copy.score[0] << ")" << endl;
+
+        copy.score[0] = copy.score[copy.size - 1];   // same steps as extractMax
+        copy.title[0] = copy.title[copy.size - 1];
+        copy.size--;
+
+        if (copy.size > 0)
+            copy.heapifyDown(0);
+    }
 }

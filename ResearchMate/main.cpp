@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <cstdlib>
 #include <limits>
 #include "graph.h"
 #include "bfs.h"
@@ -33,6 +34,56 @@ string readTitle() {
     return t;
 }
 
+void recommend(Graph& graph, int scores[], int v) {
+    Heap temp;
+
+    for (int i = 0; i < 5; i++)
+        if (graph.isRelated(v, i))
+            temp.insert(scores[i], graph.getTitle(i), false);
+
+    if (temp.isEmpty()) {
+        cout << "No recommendations found." << endl;
+        return;
+    }
+
+    cout << "Recommended papers for " << graph.getTitle(v) << ":\n";
+    temp.displayRanked();
+}
+
+void addPaper(HashTable& table, BST& tree, Heap& heap) {
+    if (heap.getSize() == 10) {
+        cout << "Storage is full (10 papers)." << endl;
+        return;
+    }
+
+    int id = readInt("Enter paper ID (0-9999): ", 0, 9999);
+
+    if (tree.contains(id)) {
+        cout << "Paper ID already exists!" << endl;
+        return;
+    }
+
+    string t = readTitle();
+    int s = readInt("Enter relevance score (0-100): ", 0, 100);
+
+    table.insert(id, t);
+    tree.insert(id, t);
+    heap.insert(s, t);
+}
+
+void connectPapers(Graph& graph) {
+    int a = readInt("Enter first paper vertex (0-4): ", 0, 4);
+    int b = readInt("Enter second paper vertex (0-4): ", 0, 4);
+
+    if (a == b) {
+        cout << "A paper cannot be connected to itself." << endl;
+        return;
+    }
+
+    graph.addConnection(a, b);
+    cout << graph.getTitle(a) << " is now connected to " << graph.getTitle(b) << "." << endl;
+}
+
 void showMenu() {
     cout << "\n========================================\n";
     cout << "           RESEARCHMATE\n";
@@ -56,6 +107,10 @@ void showMenu() {
     cout << "16. Display Highest Priority Paper\n";
     cout << "17. Extract Highest Priority Paper\n";
     cout << "18. Display Heap\n";
+    cout << "19. Display Paper Tags\n";
+    cout << "20. Recommend Related Papers\n";
+    cout << "21. Add New Paper (Hash Table + BST + Heap)\n";
+    cout << "22. Connect Two Papers\n";
     cout << " 0. Exit\n";
 }
 
@@ -74,6 +129,12 @@ int main() {
     graph.addConnection(1, 3);
     graph.addConnection(2, 4);
 
+    graph.setPaper(0, "Machine Learning", "AI", "Learning");
+    graph.setPaper(1, "Artificial Intelligence", "AI", "Reasoning");
+    graph.setPaper(2, "Deep Learning", "Learning", "Vision");
+    graph.setPaper(3, "Data Science", "Data", "Reasoning");
+    graph.setPaper(4, "Neural Networks", "Learning", "Vision");
+
     int ids[5] = { 101, 102, 103, 104, 105 };
     string titles[5] = { "Machine Learning", "Artificial Intelligence",
                          "Deep Learning", "Data Science", "Neural Networks" };
@@ -86,15 +147,14 @@ int main() {
         heap.insert(scores[i], titles[i]);
     }
 
-    cout << "\nPaper vertices: 0=Machine Learning, 1=Artificial Intelligence, "
-        "2=Deep Learning, 3=Data Science, 4=Neural Networks\n";
-
     int adj[5][5];
     int choice;
-
+    string names[5];
+    system("cls");
     do {
+        system("cls");
         showMenu();
-        choice = readInt("\nEnter your choice: ", 0, 18);
+        choice = readInt("\nEnter your choice: ", 0, 22);
         cout << endl;
 
         switch (choice) {
@@ -108,12 +168,14 @@ int main() {
 
         case 3:
             graph.getAdjacencyMatrix(adj);
-            bfs.search(adj, readInt("Enter start vertex (0-4): ", 0, 4));
+            graph.getTitles(names);
+            bfs.search(adj, names, readInt("Enter start vertex (0-4): ", 0, 4));
             break;
 
         case 4:
             graph.getAdjacencyMatrix(adj);
-            dfs.searchAll(adj);
+            graph.getTitles(names);
+            dfs.searchAll(adj, names);
             break;
 
         case 5: {
@@ -159,10 +221,24 @@ int main() {
         case 16: heap.displayTopPaper(); break;
         case 17: heap.extractMax();      break;
         case 18: heap.display();         break;
+        case 19: graph.showTags(); break;
+        case 20:
+            recommend(graph, scores, readInt("Enter paper vertex (0-4): ", 0, 4));
+            break;
+        case 21:
+            addPaper(table, tree, heap);
+            break;
+        case 22:
+            connectPapers(graph);
+            break;
 
         case 0:
             cout << "Goodbye!" << endl;
             break;
+        }
+        if (choice != 0) {
+            cout << "\nPress Enter to continue...";
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
         }
     } while (choice != 0);
 

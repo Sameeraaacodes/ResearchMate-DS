@@ -1,4 +1,6 @@
 #pragma once
+#include <string>
+using namespace std;
 
 class BFS {
 private:
@@ -7,5 +9,5 @@ private:
 public:
     BFS();
     void resetVisited();
-    void search(int adj[5][5], int start);
+    void search(int adj[5][5], string names[5], int start);
 };

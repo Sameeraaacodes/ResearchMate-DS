@@ -13,10 +13,11 @@ private:
 
 public:
     Heap();
-    void insert(int paperScore, string paperTitle);
+    void insert(int paperScore, string paperTitle, bool show = true);
     void displayTopPaper();
     void extractMax();
     void display();
     int getSize();
     bool isEmpty();
+    void displayRanked();
 };
