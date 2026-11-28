@@ -147,6 +147,14 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="bfs.cpp" />
   </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="bfs.h" />
+    <ClInclude Include="BST.h" />
+    <ClInclude Include="dfs.h" />
+    <ClInclude Include="graph.h" />
+    <ClInclude Include="hashtable.h" />
+    <ClInclude Include="HEAP.h" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

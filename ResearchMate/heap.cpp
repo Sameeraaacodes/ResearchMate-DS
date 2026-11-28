@@ -1,148 +1,113 @@
-
+#include "Heap.h"
 #include <iostream>
-#include <string>
+#include <utility>
 using namespace std;
 
-class Heap {
-    int score[10];
-    string title[10];
-    int size;
+Heap::Heap() {
+    size = 0;
+}
 
-    void heapifyUp(int index) {
-        // Move the paper upward while its score is greater than its parent
-        while (index > 0) {
-            int parent = (index - 1) / 2;
+void Heap::heapifyUp(int index) {
+    while (index > 0) {
+        int parent = (index - 1) / 2;
 
-            if (score[index] > score[parent]) {
-                swap(score[index], score[parent]);
-                swap(title[index], title[parent]);
-
-                index = parent;
-            }
-            else {
-                break;
-            }
+        if (score[index] > score[parent]) {
+            swap(score[index], score[parent]);
+            swap(title[index], title[parent]);
+            index = parent;
+        }
+        else {
+            break;
         }
     }
+}
 
-    void heapifyDown(int index) {
-        // Move the paper downward to restore the Max Heap property
-        while (true) {
-            int largest = index;
-            int left = 2 * index + 1;
-            int right = 2 * index + 2;
+void Heap::heapifyDown(int index) {
+    while (true) {
+        int largest = index;
+        int left = 2 * index + 1;
+        int right = 2 * index + 2;
 
-            if (left < size && score[left] > score[largest]) {
-                largest = left;
-            }
-
-            if (right < size && score[right] > score[largest]) {
-                largest = right;
-            }
-
-            if (largest != index) {
-                swap(score[index], score[largest]);
-                swap(title[index], title[largest]);
-
-                index = largest;
-            }
-            else {
-                break;
-            }
-        }
-    }
-
-public:
-    Heap() {
-        size = 0;
-    }
-
-    void insert(int paperScore, string paperTitle) {
-        if (size == 10) {
-            cout << "Heap is full!" << endl;
-            return;
+        if (left < size && score[left] > score[largest]) {
+            largest = left;
         }
 
-        score[size] = paperScore;
-        title[size] = paperTitle;
-
-        heapifyUp(size);
-        size++;
-
-        cout << "Paper inserted successfully." << endl;
-    }
-
-    void displayTopPaper() {
-        if (size == 0) {
-            cout << "Heap is empty." << endl;
-            return;
+        if (right < size && score[right] > score[largest]) {
+            largest = right;
         }
 
-        cout << "Highest Priority Paper: "
-            << title[0] << " (Score: " << score[0] << ")" << endl;
-    }
-
-    void extractMax() {
-        if (size == 0) {
-            cout << "Heap is empty." << endl;
-            return;
+        if (largest != index) {
+            swap(score[index], score[largest]);
+            swap(title[index], title[largest]);
+            index = largest;
         }
-
-        cout << "Removed Paper: " << title[0]
-            << " (Score: " << score[0] << ")" << endl;
-
-        score[0] = score[size - 1];
-        title[0] = title[size - 1];
-
-        size--;
-
-        if (size > 0) {
-            heapifyDown(0);
+        else {
+            break;
         }
     }
+}
 
-    void display() {
-        if (size == 0) {
-            cout << "Heap is empty." << endl;
-            return;
-        }
-
-        cout << "\nResearch Papers by Heap Array:\n";
-
-        for (int i = 0; i < size; i++) {
-            cout << title[i] << " - Score: " << score[i] << endl;
-        }
+void Heap::insert(int paperScore, string paperTitle) {
+    if (size == 10) {
+        cout << "Heap is full!" << endl;
+        return;
     }
 
-    int getSize() {
-        return size;
+    score[size] = paperScore;
+    title[size] = paperTitle;
+
+    heapifyUp(size);
+    size++;
+
+    cout << "Paper inserted successfully." << endl;
+}
+
+void Heap::displayTopPaper() {
+    if (size == 0) {
+        cout << "Heap is empty." << endl;
+        return;
     }
 
-    bool isEmpty() {
-        return size == 0;
+    cout << "Highest Priority Paper: "
+        << title[0] << " (Score: " << score[0] << ")" << endl;
+}
+
+void Heap::extractMax() {
+    if (size == 0) {
+        cout << "Heap is empty." << endl;
+        return;
     }
-};
 
-int main() {
-    Heap h;
+    cout << "Removed Paper: " << title[0]
+        << " (Score: " << score[0] << ")" << endl;
 
-    h.insert(85, "Artificial Intelligence");
-    h.insert(95, "Machine Learning");
-    h.insert(70, "Deep Learning");
-    h.insert(60, "Data Science");
-    h.insert(80, "Neural Networks");
+    score[0] = score[size - 1];
+    title[0] = title[size - 1];
 
-    cout << "\nCurrent Heap:";
-    h.display();
+    size--;
 
-    cout << "\n";
-    h.displayTopPaper();
+    if (size > 0) {
+        heapifyDown(0);
+    }
+}
 
-    cout << "\nExtracting Maximum:\n";
-    h.extractMax();
+void Heap::display() {
+    if (size == 0) {
+        cout << "Heap is empty." << endl;
+        return;
+    }
 
-    cout << "\nHeap After Extraction:";
-    h.display();
+    cout << "\nResearch Papers by Heap Array:\n";
 
-    return 0;
+    for (int i = 0; i < size; i++) {
+        cout << title[i] << " - Score: " << score[i] << endl;
+    }
+}
+
+int Heap::getSize() {
+    return size;
+}
+
+bool Heap::isEmpty() {
+    return size == 0;
 }
