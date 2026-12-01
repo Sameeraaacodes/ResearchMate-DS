@@ -1,0 +1,37 @@
+# ninja log v7
+9	177	8178481715618801	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	49cadbc02792ad2f
+9	177	8178481715618801	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	49cadbc02792ad2f
+178	8206	8178481795878289	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	1fbaf6d0c16f4af0
+178	8206	8178481795878289	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	1fbaf6d0c16f4af0
+8207	8910	8178481796036166	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	62842a666a7063d2
+8207	8910	8178481796036166	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	62842a666a7063d2
+8911	9059	8178481804444272	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	c1f055e7518a9e77
+8911	9059	8178481804444272	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	c1f055e7518a9e77
+9059	9226	8178481805986059	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	355aa0dd5b173806
+9059	9226	8178481805986059	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	355aa0dd5b173806
+9227	9436	8178481808158285	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	a72bdb926320fbae
+9227	9436	8178481808158285	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	a72bdb926320fbae
+9436	9614	8178481809946589	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	5dea52f4509ec849
+9436	9614	8178481809946589	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	5dea52f4509ec849
+9614	9816	8178481811951582	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	12ce00707714f36c
+9614	9816	8178481811951582	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	12ce00707714f36c
+9817	10030	8178481814144448	CMakeFiles/glfw-populate-complete	9623be5eb24f6b40
+9817	10030	8178481814144448	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	9623be5eb24f6b40
+9817	10030	8178481814144448	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	9623be5eb24f6b40
+9817	10030	8178481814144448	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	9623be5eb24f6b40
+11	390	8178488206149603	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	62842a666a7063d2
+11	390	8178488206149603	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	62842a666a7063d2
+391	512	8178488211046828	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	c1f055e7518a9e77
+391	512	8178488211046828	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	c1f055e7518a9e77
+512	625	8178488212188820	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	355aa0dd5b173806
+512	625	8178488212188820	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	355aa0dd5b173806
+625	728	8178488213197199	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	a72bdb926320fbae
+625	728	8178488213197199	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	a72bdb926320fbae
+728	830	8178488214248964	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	5dea52f4509ec849
+728	830	8178488214248964	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	5dea52f4509ec849
+831	921	8178488215144707	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	12ce00707714f36c
+831	921	8178488215144707	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	12ce00707714f36c
+922	1064	8178488216576712	CMakeFiles/glfw-populate-complete	9623be5eb24f6b40
+922	1064	8178488216576712	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	9623be5eb24f6b40
+922	1064	8178488216576712	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	9623be5eb24f6b40
+922	1064	8178488216576712	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	9623be5eb24f6b40

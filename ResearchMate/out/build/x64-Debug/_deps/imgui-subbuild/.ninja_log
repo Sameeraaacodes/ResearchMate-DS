@@ -1,0 +1,37 @@
+# ninja log v7
+36	380	8178481894296446	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	6f510b042dd218c5
+36	380	8178481894296446	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	6f510b042dd218c5
+383	17150	8178482061939451	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	73e9f8c3eea026b9
+383	17150	8178482061939451	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	73e9f8c3eea026b9
+17151	18112	8178482062233186	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	97c944e2e0a1aceb
+17151	18112	8178482062233186	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	97c944e2e0a1aceb
+18113	18413	8178482074566836	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	ccf7072b90dd0178
+18113	18413	8178482074566836	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	ccf7072b90dd0178
+18413	18641	8178482076972781	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	3fe2048a51668960
+18413	18641	8178482076972781	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	3fe2048a51668960
+18641	18807	8178482078639781	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	88c907be16643fb4
+18641	18807	8178482078639781	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	88c907be16643fb4
+18807	19077	8178482081233641	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	cc246d2144ab2389
+18807	19077	8178482081233641	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	cc246d2144ab2389
+19077	19327	8178482083715468	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	5f163526a83ed25c
+19077	19327	8178482083715468	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	5f163526a83ed25c
+19328	19633	8178482086774400	CMakeFiles/imgui-populate-complete	3fbb8c946816d3be
+19328	19633	8178482086774400	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	3fbb8c946816d3be
+19328	19633	8178482086774400	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete	3fbb8c946816d3be
+19328	19633	8178482086774400	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	3fbb8c946816d3be
+9	254	8178488221287110	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	97c944e2e0a1aceb
+9	254	8178488221287110	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	97c944e2e0a1aceb
+255	340	8178488224535561	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	ccf7072b90dd0178
+255	340	8178488224535561	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	ccf7072b90dd0178
+341	431	8178488225410277	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	3fe2048a51668960
+341	431	8178488225410277	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	3fe2048a51668960
+432	538	8178488226495784	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	88c907be16643fb4
+432	538	8178488226495784	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	88c907be16643fb4
+539	631	8178488227425790	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	cc246d2144ab2389
+539	631	8178488227425790	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	cc246d2144ab2389
+631	771	8178488228779861	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	5f163526a83ed25c
+631	771	8178488228779861	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	5f163526a83ed25c
+772	977	8178488230875835	CMakeFiles/imgui-populate-complete	3fbb8c946816d3be
+772	977	8178488230875835	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	3fbb8c946816d3be
+772	977	8178488230875835	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete	3fbb8c946816d3be
+772	977	8178488230875835	D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	3fbb8c946816d3be

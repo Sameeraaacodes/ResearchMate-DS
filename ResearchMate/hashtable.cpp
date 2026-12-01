@@ -60,3 +60,17 @@ void HashTable::search(int key) {
 
     cout << "Paper Not Found" << endl;
 }
+
+
+bool HashTable::contains(int key) {
+    for (int i = 0; i < 10; i++) {
+        if (id[i] == key) {
+            return true;
+        }
+    }
+    return false;
+}
+
+bool HashTable::isFull() {
+    return count == 10;
+}

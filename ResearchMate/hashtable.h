@@ -12,5 +12,7 @@ public:
     HashTable();
     int hashFunction(int key);
     void insert(int key, string name);
+    bool contains(int key);
+    bool isFull();
     void search(int key);
 };

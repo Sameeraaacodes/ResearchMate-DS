@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/cmake_install.cmake",
+		"D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-build/cmake_install.cmake",
+		"D:/New folder/PROGRAMMING/Data Structures/ResearchMate DS/ResearchMate/out/build/x64-Debug/_deps/glfw-build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
